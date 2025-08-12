@@ -1,0 +1,25 @@
+version: "2"
+authtoken: "YOUR_AUTH_TOKEN_HERE"
+tunnels:
+  web:
+    proto: http
+    addr: 5173
+    inspect: true
+    allow_host_header: true
+    bind_tls: false
+    # Allow all origins to prevent forbidden errors
+    allow_origin: "*"
+    # Disable security restrictions that cause forbidden errors
+    inspect: false
+    # Allow all headers
+    allow_headers: "*"
+    # Allow all methods
+    allow_methods: "*"
+    # Disable ngrok's built-in security
+    basic_auth: []
+    # Allow all IPs
+    allow_ip: "0.0.0.0/0"
+    # Disable rate limiting
+    rate_limit: 0
+    # Allow all user agents
+    user_agent: "*" 
